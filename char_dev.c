@@ -148,6 +148,9 @@ void mychardev_init(void)
         cdev_init(&platform_char_drive_data[i].cdev, &mychardev_fops);
         platform_char_drive_data[i].cdev.owner = THIS_MODULE;
 
+        //dynamic memory allocation to the device buffer
+        platform_char_drive_data[i].buffer = kmalloc(platform_char_drive_data[i].size, GFP_KERNEL);
+
         // add device to the system where "i" is a Minor number of the new device
         cdev_add(&platform_char_drive_data[i].cdev, MKDEV(dev_major, i), 1);
 

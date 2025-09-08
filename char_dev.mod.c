@@ -31,6 +31,7 @@ __used __section("__versions") = {
 	{ 0x9f222e1e, "alloc_chrdev_region" },
 	{ 0x3d568d84, "class_create" },
 	{ 0xeb9d7920, "cdev_init" },
+	{ 0xd710adbf, "__kmalloc_noprof" },
 	{ 0xf212d1ce, "cdev_add" },
 	{ 0x0cf2b0e8, "device_create" },
 	{ 0xd272d446, "__stack_chk_fail" },
@@ -53,6 +54,7 @@ __used __section("__version_ext_crcs") = {
 	0x9f222e1e,
 	0x3d568d84,
 	0xeb9d7920,
+	0xd710adbf,
 	0xf212d1ce,
 	0x0cf2b0e8,
 	0xd272d446,
@@ -74,6 +76,7 @@ __used __section("__version_ext_names") =
 	"alloc_chrdev_region\0"
 	"class_create\0"
 	"cdev_init\0"
+	"__kmalloc_noprof\0"
 	"cdev_add\0"
 	"device_create\0"
 	"__stack_chk_fail\0"
@@ -84,4 +87,4 @@ __used __section("__version_ext_names") =
 MODULE_INFO(depends, "");
 
 
-MODULE_INFO(srcversion, "5B0EC66D5791415D455EABE");
+MODULE_INFO(srcversion, "01DD130F93F3F28F9B3A921");
